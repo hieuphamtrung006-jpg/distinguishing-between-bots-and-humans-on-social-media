@@ -1,4 +1,4 @@
-# Reddit Bot Detection Dataset v2
+﻿# Reddit Bot Detection Dataset v2
 
 Bộ dữ liệu gồm **1.944 tài khoản Reddit** và **58.537 bài đăng, bình luận** từ Arctic Shift trong **09/2025–08/2026**. Nhãn gồm **1.240 Bot** và **704 User**.
 
@@ -11,7 +11,7 @@ Bước kiểm chứng bổ sung bằng chứng từ Reddit và làm tiêu chí 
 
 ## Files
 
-- **BotSim-24** · [Users.csv](Users.csv) · [user_post_comment.json](user_post_comment.json). Dòng dữ liệu **1–704** là User và **705–1.944** là Bot. Đọc nhãn trước khi sắp xếp CSV.
-- **Bản full** · [Users.csv](full/Users.csv) · [user_post_comment.json](full/user_post_comment.json). CSV có `label` và `split`. JSON giữ các trường activity từ Silver.
+- **Dữ liệu owner dùng trong pipeline** · [Users.csv](Users.csv) · [user_post_comment.json](user_post_comment.json). Dòng dữ liệu **1–704** là User và **705–1.944** là Bot. Đọc nhãn trước khi sắp xếp CSV.
+- metadata.json ghi nguồn và checksum của các bản dữ liệu.
 
 Dùng `user_id` để nối hai file trong cùng một bản. [Thống kê và split](report.json) · [Nguồn và checksum](metadata.json)
